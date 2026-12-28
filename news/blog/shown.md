@@ -1,0 +1,29 @@
+# 이미 보낸 기사
+## 2026-12-27 (시험 목록)
+1. 변압기 줄 선다 (아이뉴스24, 12/26) https://m.inews24.com/v/9991914
+2. 변전소는 6년 (세계일보, 12/26) https://segye.com/newsView/20261225504206
+3. 동서울변환소 인허가 착수 (아시아경제, 12/21) https://view.asiae.co.kr/article/2026122117595250072
+4. 통합발전사 유치 구도 (뉴데일리, 12/25) https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450230.html
+5. 체코 원전 기자재 조달 (주간한국, 12/24) https://weekly.hankooki.com/news/articleView.html?idxno=7200427
+6. 격변하는 공기업 (주간한국, 12/27) https://weekly.hankooki.com/news/articleView.html?idxno=7200318
+7. 800MW 서남권 해상풍력 (국민일보, 12/17) https://www.kmib.co.kr/article/20261217500167
+8. AI 변전소 (뉴스1, 12/15) https://www.news1.kr/economy/idustry-trade/6387465
+## 2026-12-28 (추천: 1, 2, 5, 7, 8)
+1. 12차 전기본 내년 1월로 (파이낸셜뉴스, 12/27) https://www.fnnews.com/news/202612271814505186
+2. 동서울변환소 충돌 예고 (아시아투데이, 12/23) https://www.asiatoday.co.kr/kn/view.php?key=20261223010009747
+3. 송전망 확충 발등의 불 (이투데이, 12/23) https://www.etoday.co.kr/news/view/2663769
+4. [AI] 한전 활선작업차 스타링크 (전기신문, 12/23) https://www.electimes.com/news/articleView.html?idxno=376583
+5. HD현대일렉트릭 美 변압기 수주 (이투데이, 12/27) https://www.etoday.co.kr/news/view/2665529
+6. 한전 5년 뒤 쓸 변압기까지 발주 (뉴스1, 12/22) https://www.news1.kr/industry/general-industry/6395242
+7. [AI] AI DC로 영역 넓히는 K-중후장대 (매일일보, 12/27) https://www.m-i.kr/news/articleView.html?idxno=2035202
+8. 지역 정치에 몸살 앓는 해상풍력 (아시아경제, 12/25) https://view.asiae.co.kr/article/2026122316333840001
+
+## 2026-12-29 (게시글 1: 1~4, 게시글 2: 5~8)
+1. 호남 팹 2년 내 전력공급 속도전 (이투데이, 12/21) https://www.etoday.co.kr/news/view/2662766
+2. 새만금~신서산 송전선로, 주민대표 빠진 대안위가 정한다 (오마이뉴스, 12/23) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296860
+3. [AI] 한전, AI로 변전설비 고장 예측 (폴리뉴스, 12/18) https://www.polinews.co.kr/news/articleView.html?idxno=751101
+4. 기후부 2027년도 예산 25.2조 (세계일보, 12/3) https://www.segye.com/newsView/20261203504678 / 보충: 뉴스1 12/3, 아이뉴스24 12/26
+5. HD현대일렉트릭 5919억원 투자 (서울파이낸스, 12/17) https://www.seoulfn.com/news/articleView.html?idxno=646065 / 보충: 폴리뉴스 12/16
+6. LS일렉트릭 이익 개선 1위 (조선비즈, 12/24) https://m.news.nate.com/view/20261224n25515
+7. 전선 회사가 왜 1만t 넘는 배까지 사들일까 (세계일보, 12/27) https://www.segye.com/newsView/20261227501666
+8. 울산 해상풍력 첫 삽도 2030년으로 (서울경제, 12/22) https://www.sedaily.com/article/20129511
