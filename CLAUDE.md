@@ -17,6 +17,9 @@
 4. `python3 publish.py 날짜` (시험 실행) → 3장을 보여주고 확인받기.
 5. "올려" 뒤: `data/날짜.json`과 `out/날짜/`의 카드 3장을 커밋·push → `python3 publish.py 날짜 --post 확인코드` → 게시기록.json도 커밋·push (두 번 올리는 것을 막는다).
 
+## 다른 게시글 (사용자가 완성한 사진 묶음)
+`out/이름/01.jpg`부터 번호대로, 글은 `data/이름_글.txt`. 커밋·push 뒤 `python3 publish_album.py 이름 --rehearse` → `--post 확인코드` → 게시기록.json 커밋·push. 2~20장.
+
 ## 클라우드
 - 토큰은 환경의 Network secrets(graph.facebook.com)에 저장돼 있고 2026-12-28에 계정 연결을 확인했다. 코드와 채팅에는 값이 없다. 60일 만료라 2027-02-25쯤 사용자가 Meta 비즈니스 설정의 시스템 사용자 화면에서 새로 받는다. 2월 중순부터 미리 알린다.
 - 컨테이너는 지워지므로 push하지 않은 것은 사라진다. 이미지 주소는 지금 커밋 기준이라 게시 전에 꼭 push한다.
