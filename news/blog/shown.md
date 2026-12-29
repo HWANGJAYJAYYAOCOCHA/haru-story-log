@@ -26,4 +26,4 @@
 5. HD현대일렉트릭 5919억원 투자 (서울파이낸스, 12/17) https://www.seoulfn.com/news/articleView.html?idxno=646065 / 보충: 폴리뉴스 12/16
 6. LS일렉트릭 이익 개선 1위 (조선비즈, 12/24) https://m.news.nate.com/view/20261224n25515
 7. 전선 회사가 왜 1만t 넘는 배까지 사들일까 (세계일보, 12/27) https://www.segye.com/newsView/20261227501666
-8. 울산 해상풍력 첫 삽도 2030년으로 (서울경제, 12/22) https://www.sedaily.com/article/20129511
+8. 울산 해상풍력 첫 삽도 2030년으로 (서울경제, 12/22) https://m.sedaily.com/article/20129511
