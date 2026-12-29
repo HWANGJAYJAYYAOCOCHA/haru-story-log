@@ -19,7 +19,7 @@
 8. 지역 정치에 몸살 앓는 해상풍력 (아시아경제, 12/25) https://view.asiae.co.kr/article/2026122316333840001
 
 ## 2026-12-29 (게시글 1: 1~4, 게시글 2: 5~8)
-1. 호남 팹 2년 내 전력공급 속도전 (이투데이, 12/21) https://www.etoday.co.kr/news/view/2662766
+1. 호남 팹 2년 내 전력공급 속도전 (이투데이, 12/21) https://www.etoday.co.kr/news/view/2662766 / 보충: 디일렉 12/15
 2. 새만금~신서산 송전선로, 주민대표 빠진 대안위가 정한다 (오마이뉴스, 12/23) https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296860
 3. [AI] 한전, AI로 변전설비 고장 예측 (폴리뉴스, 12/18) https://www.polinews.co.kr/news/articleView.html?idxno=751101
 4. 기후부 2027년도 예산 25.2조 (세계일보, 12/3) https://www.segye.com/newsView/20261203504678 / 보충: 뉴스1 12/3, 아이뉴스24 12/26
