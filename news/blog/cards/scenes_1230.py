@@ -1,4 +1,4 @@
-"""2026-12-30 기사에 맞춰 새로 그린 장면. 다른 날 그대로 다시 쓰지 않는다."""
+"""2026-12-30 기사에 맞춰 새로 그린 장면. 다른 날에는 잘 맞을 때만 적당히 쓴다."""
 from news_art import *
 from news_art import VIS, bubble, transformer, tower, turb, svg, txt, vt, e
 import math
