@@ -27,3 +27,13 @@
 6. LS일렉트릭 이익 개선 1위 (조선비즈, 12/24) https://m.news.nate.com/view/20261224n25515
 7. 전선 회사가 왜 1만t 넘는 배까지 사들일까 (세계일보, 12/27) https://www.segye.com/newsView/20261227501666
 8. 울산 해상풍력 첫 삽도 2030년으로 (서울경제, 12/22) https://m.sedaily.com/article/20129511
+
+## 2026-12-30 (게시글 1: 1~4, 게시글 2: 5~8)
+1. 짓는 변전소 20→113곳 (서울경제, 12/30) https://m.sedaily.com/article/20132388 / 보충: 서울경제 12/29
+2. [AI] 데이터센터 전력 신청 '허수' 거른다 (디지털데일리, 12/30) https://www.ddaily.co.kr/page/view/2026122808122016186
+3. [AI] 한전, 전력망 확충·AI 혁신 성과로 장관 표창 (데일리한국, 12/24) https://daily.hankooki.com/news/articleView.html?idxno=1438918 / 보충: 이투데이 12/23
+4. 태양광 전력, 교류 전환 없이 건물서 바로 쓴다 (뉴스1, 12/30) https://www.news1.kr/economy/idustry-trade/6402053
+5. 효성중공업 1조원 증설 (아시아투데이, 12/29) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011503
+6. LS전선 동해사업장 (매일경제, 12/24) https://m.news.nate.com/view/20261224n07777
+7. 변압기 수출 대박의 역설 (서울파이낸스, 12/23) https://www.seoulfn.com/news/articleView.html?idxno=646743 / 보충: 아이뉴스24 12/26, 디일렉 11월
+8. 전북·충남 해상풍력 첫 예비지구 (세계일보, 12/29) https://www.segye.com/newsView/20261229516365 / 보충: 서울경제 12/29
