@@ -35,5 +35,5 @@
 4. 태양광 전력, 교류 전환 없이 건물서 바로 쓴다 (뉴스1, 12/30) https://www.news1.kr/economy/idustry-trade/6402053
 5. 효성중공업 1조원 증설 (아시아투데이, 12/29) https://www.asiatoday.co.kr/kn/view.php?key=20261229010011503
 6. LS전선 동해사업장 (매일경제, 12/24) https://m.news.nate.com/view/20261224n07777
-7. 변압기 수출 대박의 역설 (서울파이낸스, 12/23) https://www.seoulfn.com/news/articleView.html?idxno=646743 / 보충: 아이뉴스24 12/26, 디일렉 11월
+7. 변압기 수출 대박의 역설 (서울파이낸스, 12/25) https://www.seoulfn.com/news/articleView.html?idxno=646743 / 보충: 아이뉴스24 12/26, 디일렉 12/15
 8. 전북·충남 해상풍력 첫 예비지구 (세계일보, 12/29) https://www.segye.com/newsView/20261229516365 / 보충: 서울경제 12/29
