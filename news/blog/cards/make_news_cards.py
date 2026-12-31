@@ -12,7 +12,7 @@ import base64, concurrent.futures, html, json, os, pathlib, re, shutil, subproce
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from news_art import *
-import scenes_1230
+import scenes_1230, scenes_1231
 d = json.loads(pathlib.Path(sys.argv[1]).read_text(encoding="utf-8-sig"))
 out = pathlib.Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 FONT = base64.b64encode((HERE / "../../instagram/fonts/PretendardVariable.woff2").read_bytes()).decode()
