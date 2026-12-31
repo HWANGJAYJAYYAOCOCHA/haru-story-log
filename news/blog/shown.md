@@ -37,3 +37,13 @@
 6. LS전선 동해사업장 (매일경제, 12/24) https://m.news.nate.com/view/20261224n07777
 7. 변압기 수출 대박의 역설 (서울파이낸스, 12/25) https://www.seoulfn.com/news/articleView.html?idxno=646743 / 보충: 아이뉴스24 12/26, 디일렉 12/15
 8. 전북·충남 해상풍력 첫 예비지구 (세계일보, 12/29) https://www.segye.com/newsView/20261229516365 / 보충: 서울경제 12/29
+
+## 2026-12-31 (게시글 1: 1~4, 게시글 2: 5~8)
+1. 남는 태양광 전기 담을 '그릇' 모자란다 (세계일보, 12/31) https://www.segye.com/newsView/20261230517158 / 보충: 뉴데일리 12/31 고흥 BESS
+2. 열차가 만든 전기 놓고 코레일·한전 다툼 (세계일보, 12/30) https://www.segye.com/newsView/20261230506429
+3. 9개 단체, 지역별 도매가격제 반대 (세계일보, 12/29) https://www.segye.com/newsView/20261229504909 / 보충: 세계일보 12/22 산업용 지역요금제
+4. 韓日 '전기섬' 해저 송전망 구상 (이투데이, 12/30) https://www.etoday.co.kr/news/view/2666343
+5. [AI] LS일렉트릭·블룸에너지 누적 수주 5억 달러 (서울경제, 12/28) https://m.sedaily.com/article/20131437
+6. LS전선 매출 10조원 성큼 (데일리한국, 12/31) https://daily.hankooki.com/news/articleView.html?idxno=1440686 / 보충: 서울경제 11/3 부채
+7. 미국 외국산 전력장비 규제, 변압기 특수 (매일경제, 12/30) https://m.news.nate.com/view/20261230n28643 / 보충: 아시아경제 12/30, 디지털데일리 12/30
+8. 두 번 유찰된 추자 해상풍력 재공모 (파이낸셜뉴스, 12/31) https://www.fnnews.com/news/202612311506487457 / 보충: 노컷뉴스 12/31
