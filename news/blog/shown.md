@@ -47,3 +47,13 @@
 6. LS전선 매출 10조원 성큼 (데일리한국, 12/31) https://daily.hankooki.com/news/articleView.html?idxno=1440686 / 보충: 서울경제 11/3 부채
 7. 미국 외국산 전력장비 규제, 변압기 특수 (매일경제, 12/30) https://m.news.nate.com/view/20261230n28643 / 보충: 아시아경제 12/30, 디지털데일리 12/30
 8. 두 번 유찰된 추자 해상풍력 재공모 (파이낸셜뉴스, 12/31) https://www.fnnews.com/news/202612311506487457 / 보충: 노컷뉴스 12/31
+
+## 2027-01-01 (게시글 1: 1~4, 게시글 2: 5~8)
+1. 변전소 짓는 데 6년2개월, 민간 참여 (세계일보, 1/1) https://www.segye.com/newsView/20270101504444 / 보충: 연합뉴스 8/20, 중소기업신문 12/29
+2. 아파트 전기료 나누는 방식 (세계일보, 1/1) https://www.segye.com/newsView/20270101505152
+3. 한전 바레인 발전·담수화 우선협상 (파이낸셜뉴스, 12/30) https://www.fnnews.com/news/202612301825384411
+4. [AI] 남부발전·한전KDN 미국 공동 진출 (뉴데일리, 12/31) https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150217.html / 보충: 뉴스핌 12/30 독일 전력망
+5. [AI] LS일렉트릭 춘천 AI 데이터센터 (중소기업신문, 12/28) https://www.smedaily.co.kr/news/articleView.html?idxno=368110
+6. 정제 구리 15% 관세 (블로터, 1/1) https://www.bloter.net/news/articleView.html?idxno=683010 / 보충: 서울경제 11/3
+7. 변압기 호황 2막, 영업익 4조 (블로터, 12/31) https://www.bloter.net/news/articleView.html?idxno=682798
+8. 두산에너빌리티 제주 한동평대 해상풍력 (중소기업신문, 12/23) https://www.smedaily.co.kr/news/articleView.html?idxno=368000
