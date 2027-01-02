@@ -57,3 +57,13 @@
 6. 정제 구리 15% 관세 (블로터, 1/1) https://www.bloter.net/news/articleView.html?idxno=683010 / 보충: 서울경제 11/3
 7. 변압기 호황 2막, 영업익 4조 (블로터, 12/31) https://www.bloter.net/news/articleView.html?idxno=682798
 8. 두산에너빌리티 제주 한동평대 해상풍력 (중소기업신문, 12/23) https://www.smedaily.co.kr/news/articleView.html?idxno=368000
+
+## 2027-01-02 (게시글 1: 1~4, 게시글 2: 5~8)
+1. [AI] 데이터센터와 미국 가정 전기료 (포춘코리아, 1/2) https://m.news.nate.com/view/20270102n05051
+2. 태안화력 2호기 직원과 협력사 재배치 (세계일보, 1/2) https://www.segye.com/newsView/20261231513353
+3. 한전KDN 단선 검출 특허 무상 이전 (데일리안, 12/30) https://m.news.nate.com/view/20261230n27513
+4. 서해안 해저케이블 1.2조 발주 앞둔 LS전선·대한전선 (더팩트, 1/1) https://m.news.nate.com/view/20270101n00372
+5. [AI] HD현대중공업 힘센엔진 데이터센터 수주 (매일경제, 12/31) https://m.news.nate.com/view/20261231n22783
+6. [AI] 두산퓨얼셀 해외 수주와 적자 (폴리뉴스, 1/1) https://www.polinews.co.kr/news/articleView.html?idxno=752158
+7. 한미 원전협력, 두산에너빌리티 (중소기업신문, 1/2) https://www.smedaily.co.kr/news/articleView.html?idxno=368299
+8. 독일 해상풍력 사업권 반납 검토 (세계일보, 1/1) https://www.segye.com/newsView/20270101506717
